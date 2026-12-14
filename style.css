@@ -19,6 +19,11 @@ body {
     text-align: center;
 }
 
+.hr {
+    border: 1px solid white;
+    margin: 20px 0;
+}
+
 .theme {
     font-size: 30px;
     margin-top: 8%;
@@ -45,16 +50,25 @@ body {
     text-align: justify;
     text-align: center;
     width: 100%;
+    text-justify: inter-word;
+    hyphens: auto; 
 }
 
-.img {
+.img { 
     width: 400px;
     height: auto;
     width: 40%;
 }
 
-.button {
+.button_actualite {
     font-size: 25px;
     text-decoration: none;
     width: 100%;
+}
+
+.button_afficher::before {
+    content: "Afficher";
+}
+.button_afficher.active::before {
+    content: "Masquer";
 }
