@@ -13,12 +13,6 @@ body {
     width: 100%;
 }
 
-.title_actualite {
-    font-size: 50px;
-    width: 100%;
-    text-align: center;
-}
-
 .hr {
     border: 1px solid white;
     margin: 20px 0;
@@ -45,15 +39,6 @@ body {
     width: 100%;
 }
 
-.texte_actualite {
-    font-size: 18px;
-    text-align: justify;
-    text-align: center;
-    width: 100%;
-    text-justify: inter-word;
-    hyphens: auto; 
-}
-
 .img { 
     width: 400px;
     height: auto;
@@ -71,4 +56,59 @@ body {
 }
 .button_afficher.active::before {
     content: "Masquer";
+}
+
+/*---------------------------------CSS-About-Actualitées-----------------------------------------------------------------------------*/
+
+.title_actualite {
+    font-size: 50px;
+    width: 100%;
+    text-align: center;
+}
+
+.texte_actualite {
+    font-size: 18px;
+    text-align: justify;
+    text-align: center;
+    width: 100%;
+    text-justify: inter-word;
+    hyphens: auto; 
+}
+
+.apod_title {
+    font-size: 25px;
+    margin-top: 7%;
+    margin-left: 5%;
+}
+
+.apod_img {
+    width: 40%;
+}
+
+.apod_description {
+    text-align: justify;
+    font-size: 18px;
+}
+
+.apod_date {
+    font-size: 20px;
+    margin-left: 15%;
+}
+
+.apod_img_descritpion{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+}
+
+.apod_credit_copyright {
+    display: flex;
+    font-size: 14px;
+    justify-content: space-around;
+}
+
+.apod_url {
+    font-size: 13px;
+    margin-left: 5%;
 }
