@@ -1,0 +1,22 @@
+[
+    {
+        "title": "Qu'est-ce que l'espace ?",
+        "description": "Tout d'abord, le terme « espace » désigne principalement l'espace extra-atmosphérique : l'immense région de densité extrêmement faible située au-delà de l'atmosphère terrestre.\n\nL'espace est souvent décrit comme un vide, car il ne contient pas d'air. Mais il n'est pas réellement vide. Il contient du rayonnement, des particules de gaz et de poussière, du plasma, des champs magnétiques, des rayons cosmiques et de nombreux types d'objets.\n\nLa densité de matière varie fortement d'un endroit à l'autre. L'espace interplanétaire, l'espace interstellaire et l'espace intergalactique sont tous bien plus vides que l'atmosphère terrestre, mais ce ne sont pas des environnements identiques.",
+        "img": "Espace.jpg"
+    },
+    {
+        "title": "Les Corps Célestes",
+        "description": "L'Univers abrite une immense variété d'objets naturels, appelés corps célestes, qui se forment et évoluent sous l'effet de la gravité.\n\nLes étoiles, comme notre Soleil, sont d'énormes sphères de gaz brûlant qui produisent leur propre lumière. Autour d'elles gravitent souvent des planètes, accompagnées de leurs satellites naturels (comme la Lune).\n\nOn trouve également des objets plus petits mais tout aussi fascinants : les astéroïdes, composés de roche et de métal, et les comètes, faites de glace et de poussière, qui développent une queue lumineuse lorsqu'elles s'approchent d'une étoile.",
+        "img": "Corp celeste.webp"
+    },
+    {
+        "title": "Les Phénomènes Cosmiques",
+        "description": "Au-delà des astres classiques, l'espace est le théâtre d'événements spectaculaires et parfois extrêmes qui façonnent le cosmos.\n\nLes nébuleuses sont d'immenses nuages de gaz et de poussière où naissent de nouvelles étoiles. À l'inverse, lorsqu'une étoile très massive meurt, elle provoque une explosion gigantesque appelée supernova.\n\nCes cataclysmes peuvent donner naissance à des trous noirs, des régions où la gravité est si intense que même la lumière ne peut s'en échapper, ou alimenter des quasars, les noyaux de galaxies les plus brillants et énergétiques de l'Univers.",
+        "img": "Troue noir.webp"
+    },
+    {
+        "title": "L'exploration Spatiale",
+        "description": "Depuis le milieu du XXe siècle, l'humanité cherche à repousser ses frontières pour observer et comprendre le cosmos de plus près.\n\nGrâce à de puissantes fusées capables de s'arracher à l'attraction terrestre, des sondes robotisées ont pu visiter toutes les planètes du système solaire, tandis que des télescopes spatiaux scrutent les confins de l'Univers.\n\nDes astronautes vivent et travaillent désormais en orbite à bord de stations spatiales, préparant les prochaines grandes étapes de cette aventure : le retour durable sur la Lune et les futurs voyages habités vers Mars.",
+        "img": "un-astronaute-dans-lespace-captif-au-dessus-de-la-terre.webp"
+    }
+]
