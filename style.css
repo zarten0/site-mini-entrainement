@@ -15,7 +15,7 @@ body {
 
 .hr {
     border: 1px solid white;
-    margin: 20px 0;
+    margin: 20px;
 }
 
 .theme {
@@ -24,19 +24,18 @@ body {
     width: 100%;
 }
 
-.imgespace {
+.text_img {
     display: flex;
+    width: 100%;
     align-items: center;
     gap: 40px;
-    width: 100%;
 }
 
 .texte {
     font-size: 18px;
     text-align: justify;    
-    margin: 0;
     margin-right: 5%;
-    width: 100%;
+    margin-left: 3%;
 }
 
 .img { 
@@ -71,8 +70,6 @@ body {
     text-align: justify;
     text-align: center;
     width: 100%;
-    text-justify: inter-word;
-    hyphens: auto; 
 }
 
 .apod_title {
