@@ -12,7 +12,7 @@ fetch("https://science.nasa.gov/wp-json/wp/v2/apod-basic")
 
         console.log(donnees)
 
-        buttonSommaire.addEventListener("click", () => {
+        buttonSommaire.addEventListener("click", () => {    
 
             if (zoneSommaire.innerHTML === "") {
 
@@ -23,20 +23,20 @@ fetch("https://science.nasa.gov/wp-json/wp/v2/apod-basic")
                             <h3 class="apod_title_sommaire">${index.title}</h3>
                             <p class="apod_date_sommaire">${index.date}</p>
                         </div>
-                        <hr>`;
+                        <hr>`
 
-                    zoneSommaire.insertAdjacentHTML("beforeend", affichage);
-                });
+                    zoneSommaire.insertAdjacentHTML("beforeend", affichage)
+                })
 
-                buttonSommaire.textContent = "Masquer le sommaire";
+                buttonSommaire.textContent = "Masquer le sommaire"
 
             } else {
-                zoneSommaire.innerHTML = "";
-                buttonSommaire.textContent = "Afficher le sommaire";
+                zoneSommaire.innerHTML = ""
+                buttonSommaire.textContent = "Afficher le sommaire"
             }
-        });
+        })
             
-        
+        buttonSommaire.dispatchEvent(new Event("click"))        
 
         search_bar.addEventListener("input", () => {
 
