@@ -3,12 +3,40 @@
 
 const search_bar = document.getElementById("search_bar")
 const zoneActualites = document.getElementById("actualites")
+const zoneSommaire = document.getElementById("sommaire")
+const buttonSommaire = document.getElementById("button_sommaire")
 
 fetch("https://science.nasa.gov/wp-json/wp/v2/apod-basic")
     .then(reponse => reponse.json())
     .then(donnees => {
 
         console.log(donnees)
+
+        buttonSommaire.addEventListener("click", () => {
+
+            if (zoneSommaire.innerHTML === "") {
+
+                donnees.forEach((index) => {
+
+                    const affichage = `
+                        <div class="apod_sommaire">
+                            <h3 class="apod_title_sommaire">${index.title}</h3>
+                            <p class="apod_date_sommaire">${index.date}</p>
+                        </div>
+                        <hr>`;
+
+                    zoneSommaire.insertAdjacentHTML("beforeend", affichage);
+                });
+
+                buttonSommaire.textContent = "Masquer le sommaire";
+
+            } else {
+                zoneSommaire.innerHTML = "";
+                buttonSommaire.textContent = "Afficher le sommaire";
+            }
+        });
+            
+        
 
         search_bar.addEventListener("input", () => {
 
