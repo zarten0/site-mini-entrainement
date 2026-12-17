@@ -1,10 +1,7 @@
 body {
     font-family: Arial, Helvetica, sans-serif;
     background-color: #1A1D46;
-    margin-left: 15%;
-    margin-top: 5%;
-    margin-bottom: 5%;
-    margin-right: 10%;
+    margin: 5%;
     color: white;
 }
 
@@ -108,4 +105,28 @@ body {
 .apod_url {
     font-size: 13px;
     margin-left: 5%;
+}
+
+#button_show {
+    margin-top: 7%;
+    margin-bottom: 3%;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.apod_sommaire {
+    width: 100%;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.apod_title_sommaire {
+    margin-left: 25%;
+}
+
+.apod_date_sommaire {
+    margin-right: 25%;
 }
